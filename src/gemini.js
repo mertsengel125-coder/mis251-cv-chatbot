@@ -1,6 +1,7 @@
 import { GoogleGenAI } from '@google/genai';
 
 const DEFAULT_MODEL = 'gemini-3.5-flash-lite';
+const FALLBACK_MODEL = 'gemini-3.5-flash';
 const MAX_MESSAGE_CHARS = 800;
 const MAX_HISTORY_TURNS = 10;
 const MAX_HISTORY_CHARS = 1500;
@@ -117,17 +118,34 @@ export function createGeminiResponder({
       },
     ];
 
-    const response = await client.models.generateContent({
-      model,
-      contents,
-      config: {
-        systemInstruction,
-        temperature: 0.3,
-        maxOutputTokens: 512,
-      },
-    });
+    const callModel = async (targetModel) => {
+      const response = await client.models.generateContent({
+        model: targetModel,
+        contents,
+        config: {
+          systemInstruction,
+          temperature: 0.3,
+          maxOutputTokens: 512,
+        },
+      });
+      return response?.text?.trim();
+    };
 
-    const text = response?.text?.trim();
+    let text;
+    try {
+      text = await callModel(model);
+    } catch (err) {
+      const isTransient =
+        err?.status === 503 ||
+        /503|UNAVAILABLE|high demand/i.test(err?.message || '');
+      if (!isTransient) {
+        throw err;
+      }
+      await new Promise((resolve) => setTimeout(resolve, 500));
+      const retryModel = model === FALLBACK_MODEL ? model : FALLBACK_MODEL;
+      text = await callModel(retryModel);
+    }
+
     if (!text) {
       const error = new Error('Empty response received from Gemini API.');
       error.statusCode = 502;
