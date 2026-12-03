@@ -1,0 +1,102 @@
+{
+  "profile": {
+    "name": "Arif Mert Şengel",
+    "departments": [
+      "International Trade",
+      "Management Information Systems"
+    ],
+    "departmentsLine": "International Trade & Management Information Systems",
+    "statusLine": "Double Major Student | Operations Intern",
+    "university": "Boğaziçi University",
+    "location": "Istanbul, Türkiye",
+    "email": "mertsengel125@gmail.com",
+    "summary": "Undergraduate pursuing a Double Major in International Trade and Management Information Systems at Boğaziçi University. Combines international business, information systems, analytical thinking, and operational management with a solid foundation in mathematics and quantitative analysis."
+  },
+  "education": [
+    {
+      "institution": "Boğaziçi University",
+      "location": "Istanbul, Türkiye",
+      "degree": "International Trade & Management Information Systems — Double Major Program",
+      "period": "2024 – 2029",
+      "gpa": "3.73 / 4.00",
+      "highlights": [
+        "Pursuing a Double Major in Management Information Systems (MIS) alongside the original major in International Trade (INTT)."
+      ]
+    },
+    {
+      "institution": "Yavuz Sultan Selim High School",
+      "location": "Bandırma, Türkiye",
+      "degree": "High School Diploma",
+      "period": "2023 – 2024",
+      "gpa": "96.5 / 100",
+      "highlights": [
+        "Top of Class 2024",
+        "Ranked 1,147th nationwide in YKS (Turkish University Entrance Exam)"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Navlungo – ParkPalet",
+      "role": "Operations Intern",
+      "location": "",
+      "period": "June 2026 – Present",
+      "bullets": [
+        "Contribute to operational excellence and process optimization through data-driven analysis, KPI monitoring, and structured performance reporting.",
+        "Support the operations team in improving workflow efficiency, developing operational tracking solutions, and identifying opportunities for continuous improvement across logistics and fulfillment processes."
+      ]
+    },
+    {
+      "company": "Wanderia",
+      "role": "Financial Controller & DeFi Product Developer",
+      "location": "Istanbul, Türkiye",
+      "period": "Oct 2025 – Present",
+      "bullets": [
+        "Designed economic models and financial structures for an early-stage decentralized crowdfunding platform.",
+        "Managed operational budgets and financial forecasting to support sustainable project growth."
+      ]
+    },
+    {
+      "company": "İnceoğlu Gübre Ltd.",
+      "role": "Financial Accounting Intern",
+      "location": "Balıkesir, Türkiye",
+      "period": "Jun 2025 – Aug 2025",
+      "bullets": [
+        "Managed accounts payable and receivable, ensuring accurate processing of commercial invoices."
+      ]
+    }
+  ],
+  "extracurriculars": [
+    {
+      "organization": "Boğaziçi University IT Club (COMPEC)",
+      "role": "Chairman of the Blockchain Subcommittee",
+      "period": "Jun 2026 – Present",
+      "highlights": []
+    }
+  ],
+  "skills": {
+    "technical": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "SQL",
+      "LaTeX",
+      "MS Office",
+      "Google Workspace"
+    ]
+  },
+  "languages": [
+    {
+      "name": "Turkish",
+      "proficiency": "Native"
+    },
+    {
+      "name": "English",
+      "proficiency": "Fluent"
+    },
+    {
+      "name": "German",
+      "proficiency": "Intermediate"
+    }
+  ]
+}

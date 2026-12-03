@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arif Mert Şengel — International Trade &amp; Management Information Systems</title>
+    <meta
+      name="description"
+      content="Curriculum Vitae and AI Career Assistant for Arif Mert Şengel — International Trade & Management Information Systems Double Major Student at Boğaziçi University and Operations Intern."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar no-print">
+      <div class="topbar-inner">
+        <a class="brand" href="#top">Arif Mert Şengel</a>
+        <nav class="nav-links" aria-label="CV Sections">
+          <a href="#profile">Profile</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#leadership">Leadership</a>
+          <a href="#skills">Skills</a>
+        </nav>
+        <div class="topbar-actions">
+          <button type="button" id="print-cv-btn" class="btn-secondary">
+            Print / Save PDF
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="top" class="page-shell">
+      <main class="cv-column" aria-live="polite">
+        <section id="profile" class="cv-hero card">
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h1 id="cv-name" class="hero-name">Arif Mert Şengel</h1>
+          <div id="cv-departments" class="hero-departments">
+            <span class="dept-name">International Trade</span>
+            <span class="dept-amp" aria-hidden="true">&amp;</span>
+            <span class="dept-name">Management Information Systems</span>
+          </div>
+          <p id="cv-status" class="hero-status">Double Major Student | Operations Intern</p>
+          <p id="cv-university" class="hero-university">Boğaziçi University</p>
+          <div id="cv-meta" class="hero-meta"></div>
+          <p id="cv-summary" class="hero-summary"></p>
+        </section>
+
+        <section id="experience" class="cv-section card">
+          <div class="section-header">
+            <h2>Work Experience</h2>
+          </div>
+          <div id="experience-list" class="timeline-list"></div>
+        </section>
+
+        <section id="education" class="cv-section card">
+          <div class="section-header">
+            <h2>Education</h2>
+          </div>
+          <div id="education-list" class="timeline-list"></div>
+        </section>
+
+        <section id="leadership" class="cv-section card">
+          <div class="section-header">
+            <h2>Extracurricular Activities</h2>
+          </div>
+          <div id="extracurricular-list" class="timeline-list"></div>
+        </section>
+
+        <div class="two-col-sections">
+          <section id="skills" class="cv-section card">
+            <div class="section-header">
+              <h2>Technical Skills</h2>
+            </div>
+            <ul id="skills-list" class="badge-list"></ul>
+          </section>
+
+          <section id="languages" class="cv-section card">
+            <div class="section-header">
+              <h2>Languages</h2>
+            </div>
+            <ul id="languages-list" class="language-list"></ul>
+          </section>
+        </div>
+
+        <p id="cv-error-banner" class="error-banner hidden" role="alert"></p>
+      </main>
+
+      <aside
+        id="chat-panel"
+        class="chat-column no-print"
+        aria-label="AI Resume Assistant"
+      >
+        <div class="chat-card">
+          <div class="chat-header">
+            <div>
+              <div class="chat-title-row">
+                <span class="status-dot" aria-hidden="true"></span>
+                <h2 class="chat-title">AI Resume Assistant</h2>
+              </div>
+              <p class="chat-subtitle">
+                Grounded in Arif's academic &amp; professional CV
+              </p>
+            </div>
+            <div class="chat-header-actions">
+              <button
+                type="button"
+                id="clear-chat-btn"
+                class="icon-btn"
+                title="Reset conversation"
+              >
+                Reset
+              </button>
+              <button
+                type="button"
+                id="close-chat-btn"
+                class="icon-btn mobile-only"
+                aria-label="Close chat"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+
+          <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+
+          <div id="starter-prompts" class="starter-prompts">
+            <button
+              type="button"
+              class="prompt-chip"
+              data-prompt="Are you pursuing a double major at Boğaziçi University?"
+            >
+              Double major background
+            </button>
+            <button
+              type="button"
+              class="prompt-chip"
+              data-prompt="What are your responsibilities at Navlungo – ParkPalet?"
+            >
+              Navlungo – ParkPalet role
+            </button>
+            <button
+              type="button"
+              class="prompt-chip"
+              data-prompt="Can you summarize your professional experience?"
+            >
+              Work experience summary
+            </button>
+            <button
+              type="button"
+              class="prompt-chip"
+              data-prompt="What technical skills and languages do you have?"
+            >
+              Skills &amp; languages
+            </button>
+          </div>
+
+          <form id="chat-form" class="chat-form" novalidate>
+            <label for="chat-input" class="sr-only">
+              Ask a question about Arif Mert Şengel's CV
+            </label>
+            <textarea
+              id="chat-input"
+              class="chat-input"
+              rows="2"
+              maxlength="800"
+              placeholder="Ask about Arif's double major, experience, or skills..."
+              required
+            ></textarea>
+            <button type="submit" id="chat-submit-btn" class="btn-primary">
+              Send
+            </button>
+          </form>
+        </div>
+      </aside>
+    </div>
+
+    <button
+      type="button"
+      id="mobile-chat-toggle"
+      class="mobile-chat-fab no-print"
+      aria-expanded="false"
+      aria-controls="chat-panel"
+    >
+      Ask AI Assistant
+    </button>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
